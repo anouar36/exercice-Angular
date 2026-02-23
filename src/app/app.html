@@ -1,0 +1,8 @@
+<input
+type="text"
+[(ngModel)]="stringsherch"
+/>
+
+<app-activity-card *ngFor="let act of affich()" [activity]="act" (delete)=delete($event)></app-activity-card>
+
+
